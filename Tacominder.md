@@ -11,7 +11,7 @@ Our bot collects and stores information such as Discord user IDs and other data 
 3. Use of Bot Data
 We may use the data collected by our bot for the following purposes:
 
-- 3.1 To provide and improve our bot and services
+- To provide and improve our bot and services
 - 3.2 To analyze bot usage and user behavior
 - 3.3 To comply with legal obligations and requests from law enforcement agencies
 
