@@ -11,16 +11,16 @@ Our bot collects and stores information such as Discord user IDs and other data 
 3. Use of Bot Data
 We may use the data collected by our bot for the following purposes:
 
--To provide and improve our bot and services
--To analyze bot usage and user behavior
--To comply with legal obligations and requests from law enforcement agencies
+3.1 To provide and improve our bot and services
+3.2 To analyze bot usage and user behavior
+3.3 To comply with legal obligations and requests from law enforcement agencies
 
 4. User Responsibilities
 By using our bot, you agree to the following responsibilities:
 
--To use our bot in accordance with these terms and conditions and any applicable laws and regulations
--To ensure that any data you provide to our bot is accurate and up-to-date
--To safeguard your login credentials and protect your account from unauthorized access
+4.1 To use our bot in accordance with these terms and conditions and any applicable laws and regulations
+4.2 To ensure that any data you provide to our bot is accurate and up-to-date
+4.3 To safeguard your login credentials and protect your account from unauthorized access
 
 5. Limitations of Liability
 We are not responsible for any damages, losses, or liabilities resulting from the use of our bot. You use our bot at your own risk.
